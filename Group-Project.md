@@ -10,6 +10,10 @@ https://github.com/STID3014-A181/Repo-Team10/blob/master/JavaApplication10.rar
 
 **Reference**
 
+Java With Database Connectivity Tutorial
 
 https://www.tutorialsfield.com/registration-form-in-java-with-database-connectivity/
+
+Tutorials Point
+
 https://www.tutorialspoint.com/database_tutorials.htm
