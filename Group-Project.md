@@ -8,6 +8,10 @@ https://github.com/STID3014-A181/Repo-Team10/blob/master/project%20database.docx
 
 https://github.com/STID3014-A181/Repo-Team10/blob/master/JavaApplication10.rar
 
+**Video Presentation**
+
+
+
 **Reference**
 
 Java With Database Connectivity Tutorial
